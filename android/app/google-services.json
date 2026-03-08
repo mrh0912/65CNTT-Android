@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "864608222272",
+    "project_id": "th3-hung",
+    "storage_bucket": "th3-hung.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864608222272:android:3ca6492693ac2cc22c33a5",
+        "android_client_info": {
+          "package_name": "com.example.th3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqQcYIfnnxvYtTbBRmKGg77zL6Tg11cQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864608222272:android:c0734246635bb7bb2c33a5",
+        "android_client_info": {
+          "package_name": "com.example.th3_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqQcYIfnnxvYtTbBRmKGg77zL6Tg11cQI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
